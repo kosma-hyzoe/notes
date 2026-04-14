@@ -1,0 +1,5 @@
+count % 2 == 1:  dopisz studenta o J danych na pierszym miejscu
+else: na drugim miejscu
+
+przez parametr nazwisko ostatniego, jeśli ocena niższa niż J
+przez return liczbę najstarszych

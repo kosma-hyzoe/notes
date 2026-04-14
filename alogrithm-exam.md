@@ -1,5 +1,10 @@
 # Algorithm exam
 
+## Misc
+
+* `vec.size(0);`
+*
+
 ## Graphs
 
 * vertice, edge
@@ -20,6 +25,7 @@ import array, queue, heapq, copy, random
 
 ar = array.array('b')
 # sort in place
+
 ar.sort()
 # return sorted object
 sorted_ar = sorted(ar)
