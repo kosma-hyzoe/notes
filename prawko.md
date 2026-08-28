@@ -1,23 +1,57 @@
-* ustawa o kierujących pojazdami, prawo o ruchu drogowym
+## zbezpieczna jazda
+* na skrzyżowaniu patrzymy prosto, prawo, lewo?
 
-* jedno/dwujezdniowa - nieoddzielona, oddzielona
+## Papiery
+* dopuszczalna - DMC i rzeczywista
+* o ponad 50km/h w obszarze zab - 3 miesiące
+* czterokołowiec w zabudowanym - 50km/h
+* Dopuszczalna liczba osób przewożonych pojazdem - dowód rejestr.
+  * maks 9 osób z prawem kat. b
+* badanie techniczne w stacji kontroli pojazdów
+* przy zatrzymaniu podczas kontroli ruchu, zwraca jednostka badająca
+* międzynarodowe prawo jazdy na maks 3 lata
 
-* dwujezdniowa, niezabudowana - 100km/h
-* podwójna linia
-* MOP - miejsce obsługi podróżnych, na auto/eksp trzeba z trójkątem
 
-* Droga ekspresowa (samochodzik emoji znak) – droga: a) której jezdnie główne lub jezdnia główna są
-  przeznaczone wyłącznie do ruchu pojazdów samochodowych z wyłączeniem
-  czterokołowca; b) łączącą lub krzyżującą się na różnych poziomach z innymi
-  drogami transportu lądowego i wodnego, z dopuszczeniem wyjątkowo skrzyżowań z
-  drogami publicznymi, c) oznaczoną odpowiednimi znakami drogowymi; 100 na
-  jednojezd i 120 na dwujezd, odstęp min 60 metrów
-* droga twarda, gruntowa ("żwirowa", rodzima)
-  * z gruntu na twardą włączasz się do ruchu, więc ustępujesz
+## _dzanie, _janie
+* stojący lub wolno - omijanie (bez znacznego zwiększania prędkości)
+* z naprzeciwka - wymijanie
+* Omijanie pojazdu sygnalizującego zamiar skręcenia w lewo powinno odbywać się
+  z prawej strony.
 
-* skrzyżowanie - jeśli ten sam typ drogi i nie wewnętrzna
-  * droga twarda
-  * jak nie ma znaków, to reguła prawej strony
-* Skrzyżowaniem jest miejscem połączenia jezdni jednej drogi
-  * nie można wyprzedzać :P
-  * prosto, prawo, lewo
+## przyczepy
+* holowanie maks 60 poza zabudowanym
+* z przyczepą maks 50 w zabudowanym, maks 80 na autostradzie
+
+## Odstępy
+* W tunelu min. 50m,
+  * 5m w korku
+* na autostr i ekspr "(t * prędkość) / 2000"
+  * dwujezdniowa 120km/h+, min 60m
+* dwujezdniowa, niezabudowany - 100km/h
+* MOP - miejsce obsługi podróżnych
+* na autostr/eksp zatrzymanie z trójkątem
+* 5m w tunelu, w korku
+
+## Drogi, prędkości
+* POZA OBSZAREM ZABUDOWANYM - 90
+* Droga ekspresowa
+* a) z wyłączeniem czterokołowca
+* b) łączącą lub krzyżującą się na różnych poziomach z innymi
+drogami transportu lądowego i wodnego, z dopuszczeniem wyjątkowo skrzyżowań z
+drogami publicznymi
+* 100 na jednojezd i 120 na dwujezd
+* ograniczenie prędkości pod znakiem "obszar zabudowany" - na całym obszarze zab
+
+## Systemy
+* ESP -stabilizacja podczas jazdy po łuku drogi
+* ASP -
+* ABS - nie blokują się koła przy hamowaniu
+
+## niebiezipieczeństwa
+* zabrania się wyprzedzania **silnikowych** na skrzyż
+* wyprzedzanie we mlge - sygnał
+* osoba niewidoma - zatrzymać się, umożliwić przejście
+* Emisja czarnych lub niebieskich gęstych spalin.
+
+
+## pojęcia
