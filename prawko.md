@@ -1,16 +1,8 @@
-## zbezpieczna jazda
-* na skrzyżowaniu patrzymy prosto, prawo, lewo?
-
-## Papiery
-* dopuszczalna - DMC i rzeczywista
-* o ponad 50km/h w obszarze zab - 3 miesiące
-* czterokołowiec w zabudowanym - 50km/h
-* Dopuszczalna liczba osób przewożonych pojazdem - dowód rejestr.
-  * maks 9 osób z prawem kat. b
-* badanie techniczne w stacji kontroli pojazdów
-* przy zatrzymaniu podczas kontroli ruchu, zwraca jednostka badająca
-* międzynarodowe prawo jazdy na maks 3 lata
-
+## bezpieczna jazda
+* skrzyżowanie => SZCZEGÓLNA OSTROŻNOŚĆ
+* na skrzyżowaniu patrzymy lewo, prawo, lewo
+* wyprzedzając - dwa światła w lusterku
+* zawracanie - tylko na skrajnym lewym pasie
 
 ## _dzanie, _janie
 * stojący lub wolno - omijanie (bez znacznego zwiększania prędkości)
@@ -18,33 +10,35 @@
 * Omijanie pojazdu sygnalizującego zamiar skręcenia w lewo powinno odbywać się
   z prawej strony.
 
-## przyczepy
-* holowanie maks 60 poza zabudowanym
-* z przyczepą maks 50 w zabudowanym, maks 80 na autostradzie
 
 ## Odstępy
+* wymijając rowerzystę - 1m
 * W tunelu min. 50m,
   * 5m w korku
 * na autostr i ekspr "(t * prędkość) / 2000"
-  * dwujezdniowa 120km/h+, min 60m
-* dwujezdniowa, niezabudowany - 100km/h
 * MOP - miejsce obsługi podróżnych
 * na autostr/eksp zatrzymanie z trójkątem
 * 5m w tunelu, w korku
 
 ## Drogi, prędkości
 * POZA OBSZAREM ZABUDOWANYM - 90
+* dwujezdniowa, niezabudowany - 100km/h
 * Droga ekspresowa
-* a) z wyłączeniem czterokołowca
-* b) łączącą lub krzyżującą się na różnych poziomach z innymi
+  * a) z wyłączeniem czterokołowca
+  * b) łączącą lub krzyżującą się na różnych poziomach z innymi
 drogami transportu lądowego i wodnego, z dopuszczeniem wyjątkowo skrzyżowań z
 drogami publicznymi
 * 100 na jednojezd i 120 na dwujezd
 * ograniczenie prędkości pod znakiem "obszar zabudowany" - na całym obszarze zab
+* kolumna, hulaj, jednoślad - 1m+, a tak to "bezpieczny"
+
+## przyczepy
+* holowanie maks 60 poza zabudowanym
+* z przyczepą maks 50 w zabudowanym, maks 80 na autostradzie
 
 ## Systemy
 * ESP -stabilizacja podczas jazdy po łuku drogi
-* ASP -
+* ASR(system kontroli trakcji) - ogranicza poślizg kół (ruszanie, przyśpiesz.)
 * ABS - nie blokują się koła przy hamowaniu
 
 ## niebiezipieczeństwa
@@ -52,6 +46,37 @@ drogami publicznymi
 * wyprzedzanie we mlge - sygnał
 * osoba niewidoma - zatrzymać się, umożliwić przejście
 * Emisja czarnych lub niebieskich gęstych spalin.
+* czerwone lampki na drodze - prawa krawędź jezdni
+  * białe - lewa + oddzielanie pasów ruchu
+* awaria na autostr/esp - 100m za pojazdem
+  * poza zabud - 30-50
+  * zabud - na pojeździe lub maks 1m(tylko, jak zabronione zatrzymywanie)
 
+## Papiery
+* dopuszczalna - DMC i rzeczywista
+* o **ponad** 50km/h w obszarze zab - 3 miesiące
+* czterokołowiec w zabudowanym - 50km/h
+* Dopuszczalna liczba osób przewożonych pojazdem - dowód rejestr.
+  * maks 9 osób z prawem kat. b (3 osoby i więcej, zatrzymane prawo jazdy)
+* badanie techniczne w stacji kontroli pojazdów
+* przy zatrzymaniu podczas kontroli ruchu, zwraca jednostka badająca
+* międzynarodowe prawo jazdy na maks 3 lata
+* kat b - do 3.5 tony
+* międzynarodowe - starosta
+* b1 - "ciężki" czterokołowie, A - motocykl, AM - lekki czterokołowiec
+* trza mieć pokwitowanie zatrzymania dowodu
+* maks 2.5t z przyczepą lekką
+* kiedy badania pojazdu? skierowanie przez organ ruchu
+* jak kontrola podczas zatrzymania prawka - 5 lat cofnięte uprawnienia
 
-## pojęcia
+## TRAMWAJ
+* jeśli nie masz pierwszeństwa ze znaku/świateł - tramwaj ma pierwszeństwo
+  * ...chyba, że włącza się do ruchu :p
+
+## misc
+* nieprzytomne niemowlę - ułożyć na kocyku, żeby było w jednej linii
+* czerwona kontrolka akmulatora - nieprawidłowo działające ładowanie
+* po słupku wskaznikowym do kojewego (biały z czerwonym paskiem) nie można
+  postoju
+* przy wypadku na żądanie masz obow podać dane ubezpieczenia, umowy odpowiedzialności etc.
+* przyczepanie może przekroczyć masy własnej samochodu
