@@ -1,19 +1,14 @@
 # Super user
 
+* sudo issues for SSH: run commands with `-E`, `sudo -E gparted`
 * `man readline`
 * `less` for large files
-
-
-## bash-not-zsh
-* meta+a - beg of line
-* meta+. - !$
 
 ## fzf
 
 * ctrl+r,
 * alt+c - cd to selected dir
 * ctrl+t
-
 
 ## misc
 
@@ -53,8 +48,3 @@ ask and answer questions.
 
 [stackoverflow]: http://stackoverflow.com/questions/tagged/c
 [K&R]: https://www.amazon.com/Programming-Language-2nd-Brian-Kernighan/dp/0131103628/
-
-
-## C
-
-* `for(i=1; text[i] = (char)toupper(text[i]) != '\0'; ++i);`

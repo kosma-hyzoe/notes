@@ -1,10 +1,15 @@
+## tramwaj ma pierwszeństwo gdy
+* skrzyż równorzędne
+* oba pojazdy na tej samej drodze
+* zjazd z ronda
+
 ## bezpieczna jazda
-* skrzyżowanie => SZCZEGÓLNA OSTROŻNOŚĆ
 * na skrzyżowaniu patrzymy lewo, prawo, lewo
 * wyprzedzając - dwa światła w lusterku
 * zawracanie - tylko na skrajnym lewym pasie
 
 ## _dzanie, _janie
+* można wyprzedzić kilka pojazdów nie wracając na prawy pas!
 * stojący lub wolno - omijanie (bez znacznego zwiększania prędkości)
 * z naprzeciwka - wymijanie
 * Omijanie pojazdu sygnalizującego zamiar skręcenia w lewo powinno odbywać się
@@ -12,11 +17,10 @@
 
 
 ## Odstępy
-* wymijając rowerzystę - 1m
+* kolumna, hulaj, jednoślad - 1m+, a tak to "bezpieczny"
 * W tunelu min. 50m,
   * 5m w korku
-* na autostr i ekspr "(t * prędkość) / 2000"
-* MOP - miejsce obsługi podróżnych
+* na autostr i ekspr "prędkość podzielić na 2 (tyś.)"
 * na autostr/eksp zatrzymanie z trójkątem
 * 5m w tunelu, w korku
 
@@ -24,13 +28,13 @@
 * POZA OBSZAREM ZABUDOWANYM - 90
 * dwujezdniowa, niezabudowany - 100km/h
 * Droga ekspresowa
-  * a) z wyłączeniem czterokołowca
-  * b) łączącą lub krzyżującą się na różnych poziomach z innymi
+  * z wyłączeniem czterokołowca
+  * łączącą lub krzyżującą się na różnych poziomach z innymi
 drogami transportu lądowego i wodnego, z dopuszczeniem wyjątkowo skrzyżowań z
 drogami publicznymi
 * 100 na jednojezd i 120 na dwujezd
+* autostrada - 140
 * ograniczenie prędkości pod znakiem "obszar zabudowany" - na całym obszarze zab
-* kolumna, hulaj, jednoślad - 1m+, a tak to "bezpieczny"
 
 ## przyczepy
 * holowanie maks 60 poza zabudowanym
@@ -69,14 +73,13 @@ drogami publicznymi
 * kiedy badania pojazdu? skierowanie przez organ ruchu
 * jak kontrola podczas zatrzymania prawka - 5 lat cofnięte uprawnienia
 
-## TRAMWAJ
-* jeśli nie masz pierwszeństwa ze znaku/świateł - tramwaj ma pierwszeństwo
-  * ...chyba, że włącza się do ruchu :p
-
 ## misc
+* można wyprzedzać uprzywilejowany poza zabudowanym
+* nie można dziecka na kolanach
 * nieprzytomne niemowlę - ułożyć na kocyku, żeby było w jednej linii
 * czerwona kontrolka akmulatora - nieprawidłowo działające ładowanie
 * po słupku wskaznikowym do kojewego (biały z czerwonym paskiem) nie można
   postoju
 * przy wypadku na żądanie masz obow podać dane ubezpieczenia, umowy odpowiedzialności etc.
-* przyczepanie może przekroczyć masy własnej samochodu
+* przyczepa nie może przekroczyć masy własnej samochodu
+* * pokwitowanie po zabraniu - 24h
